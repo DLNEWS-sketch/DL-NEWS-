@@ -1,7 +1,7 @@
 {
   "name": "DL UPDAZ",
   "short_name": "DL UPDAZ",
-  "start_url": "https://dlupdaz.blogspot.com/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#c9a13b",
