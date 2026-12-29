@@ -1,34 +1,18 @@
 {
+  "id": "/DL-NEWS-/",
   "name": "DL UPDAZ",
   "short_name": "DL UPDAZ",
+  "description": "Breaking news, sports, entertainment, AI and tech, and health updates from DL Updaz.",
   "start_url": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#c9a13b",
+  "categories": ["news"],
   "icons": [
-    {
-      "src": "updaz-logo-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "updaz-logo-maskable-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "updaz-logo-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "updaz-logo-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "updaz-logo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "updaz-logo-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "updaz-logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "updaz-logo-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
