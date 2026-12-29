@@ -21,7 +21,9 @@
     <a href="https://dlupdaz.blogspot.com">Read the latest news</a>
   </main>
 <script>
-if ("serviceWorker" in navigator) {
+if ("serviceWorker" in navigator) {if (navigator.onLine) {
+  setTimeout(() => location.replace("https://dlupdaz.blogspot.com/"), 1500);
+}
   navigator.serviceWorker.register("sw.js");
 }
 </script>
